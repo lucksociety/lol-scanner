@@ -18,7 +18,7 @@
   },
   "forecast_policy": "Last pre-game freeze per event per model version. No retrospectively generated forecast is graded.",
   "forecasts": 65,
-  "generated_at": "2026-11-30T00:59:44.635023+00:00",
+  "generated_at": "2026-12-01T00:19:50.838114+00:00",
   "last_successful_refresh": "2026-11-30T00:59:34+00:00",
   "project": "lol-scanner",
   "settled_by_version": {
