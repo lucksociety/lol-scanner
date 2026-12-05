@@ -18,8 +18,8 @@
   },
   "forecast_policy": "Last pre-game freeze per event per model version. No retrospectively generated forecast is graded.",
   "forecasts": 65,
-  "generated_at": "2026-12-04T20:25:24.584061+00:00",
-  "last_successful_refresh": "2026-12-04T20:25:14+00:00",
+  "generated_at": "2026-12-05T01:29:44.331115+00:00",
+  "last_successful_refresh": "2026-12-05T01:29:32+00:00",
   "project": "lol-scanner",
   "settled_by_version": {
     "elo-map-v1": {
